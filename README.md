@@ -1,16 +1,12 @@
-## Hi there 👋
+Hi, I'm Krupa Rani Bobbadi 👋
+*Python Full-Stack Developer* — FastAPI/Django • React • SQL • REST APIs • Docker • CI/CD
 
-<!--
-**Bkruparani/Bkruparani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔭 Current project: *ToDO APP* (Auth + Django + MySQL)
+✅ I write tests with pytest and use GitHub Actions (CI)
+🌱 Learning: Python, Java, C, SQL
+🌐 Portfolio/LinkedIn:https://www.linkedin.com/public-profile/settings?trk=d_flagship3_profile_self_view_public_profile
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects (Pinned below)
+1. ToDO App – Auth, search, tests, CI
+2. School App – Django  + MySQL + async tasks
+3. E-Commerce App – Django + REST API  + React 
